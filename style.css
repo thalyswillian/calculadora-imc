@@ -13,7 +13,9 @@ body {
     padding: 32px;
     border-radius: 12px;
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
-    width: 320px;
+    width: 100%;
+    max-width: 320px;
+    margin: 16px;
     text-align: center;
 }
 
